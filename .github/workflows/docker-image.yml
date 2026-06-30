@@ -15,7 +15,7 @@ jobs:
     - name: Deploy the image to dockerhub
       run: |
         docker login -u boomika69 -p ${{secrets.DOCKER_HUB_TOKEN}}
-        docker push boomika69/firsttrigger:1S
+        docker push boomika69/firsttrigger:1
     
     
   
